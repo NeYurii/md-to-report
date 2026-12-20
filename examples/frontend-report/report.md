@@ -11,7 +11,8 @@ subjectacronym: РВЗ
 
 worknumber: 5
 listnumber: 16
-worktype: ЛР
+worktype: ЛАБОРАТОРНОЇ РОБОТИ
+worktypeabbr: ЛР
 
 topic: Підключення стилів та основи CSS-селекторів
 

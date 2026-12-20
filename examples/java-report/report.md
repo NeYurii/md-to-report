@@ -9,7 +9,8 @@ specialtycode: 1234
 subjectname: ТЕХНОЛОГІЇ ПРОГРАМУВАННЯ МОВОЮ JAVA
 subjectacronym: ТПJ
 
-worktype: ЛР
+worktype: ЛАБОРАТОРНОЇ РОБОТИ
+worktypeabbr: ЛР
 pagenums: yes
 
 worknumber: 5
